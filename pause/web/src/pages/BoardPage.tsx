@@ -102,7 +102,7 @@ export default function BoardPage() {
           value={theme}
           onChange={(e) => setTheme(e.target.value)}
         />
-        <button className="btn" type="submit" disabled={busy}>
+        <button className="btn" type="submit" disabled={busy || !gemini}>
           {busy ? "Agents running…" : gemini ? "Generate a scenario" : "Needs GEMINI_API_KEY"}
         </button>
         {err && <p className="err">{err}</p>}
