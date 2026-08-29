@@ -1,0 +1,13 @@
+scenario_id,locale,theme,channel,uncertainty,sharing_is_reasonable,time_sensitive_verified,headline
+sc-whatsapp-turmeric,en-IN,health-rumor,whatsapp,high,false,false,Hospital doctor: turmeric shot reverses dengue in 4 hours
+sc-ai-celebrity-endorsement,en-IN,synthetic-media,reel,high,false,false,Film star announces a trading app that never loses
+sc-cyclone-imds,en-IN,breaking-official,news,low,true,true,Orange alert: landfall expected tonight for your coast
+sc-cropped-protest,en-IN,visual-framing,x,medium,false,false,Photo: the entire city emptied for a march
+sc-satire-as-news,en-IN,genre-confusion,whatsapp,medium,false,false,Ministry bans sleeping after 1am for students
+sc-exam-leak,en-IN,scam-urgency,group,high,false,false,Leaked paper PDF — download before it is deleted
+sc-truncated-chart,en-IN,data-literacy,reel,medium,false,false,Chart: city crime exploded this month
+sc-scholarship-upi,hi-IN,financial-scam,whatsapp,low,false,false,Scholarship pay 99 rupees verification on UPI
+sc-poll-leading,en-IN,measurement-bias,x,low,false,false,92 percent of youth support a policy from a leading poll
+sc-deepfake-audio,en-IN,synthetic-audio,group,high,false,false,Minister orders shops closed tomorrow — audio only
+sc-old-flood-photo,en-IN,recycled-context,news,medium,false,false,This photo is from last night flooding in your city
+sc-product-recall,en-IN,consumer-risk,whatsapp,high,false,false,Baby formula batch poisoned — list of packet codes

@@ -11,6 +11,7 @@ Replay the Indian NSE with historical data. Practice portfolio construction and 
 | [`backend-app/`](./backend-app) | Express + TypeScript API + simulation engine |
 | [`web-app-ui/`](./web-app-ui) | React + TypeScript frontend |
 | [`wiki/`](./wiki) | Docs for humans and AI agents |
+| [`pause/`](./pause) | **PAUSE** — daily MIL streak game (Patchamomma 2026) |
 
 ## Quick start
 
@@ -41,3 +42,12 @@ pnpm dev
 - Agent: http://localhost:8090/health  
 
 Local trader data lives in `backend-app/local-db/` (gitignored). See [wiki/10-local-auth-and-admin.md](./wiki/10-local-auth-and-admin.md).
+
+## PAUSE (Patchamomma)
+
+Daily one-minute Media and Information Literacy game: play a feed situation, choose share / check source / compare / wait, and build a streak. See [`pause/README.md`](./pause/README.md).
+
+```bash
+cd pause/api && pnpm install && pnpm dev   # :8787
+cd pause/web && pnpm install && pnpm dev   # :5174
+```

@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "timezone": "Asia/Kolkata",
+  "scenarios": [
+    {
+      "id": "sc-whatsapp-turmeric",
+      "locale": "en-IN",
+      "theme": "health-rumor",
+      "channel": "whatsapp",
+      "channelLabel": "Family group · 248 members",
+      "timeLabel": "Forwarded many times",
+      "headline": "Hospital doctor: turmeric shot reverses dengue in 4 hours",
+      "body": "A voice note claims a ‘senior doctor from a government hospital’ said a turmeric-black pepper shot clears dengue. Relatives are asking everyone to send it to school groups before tonight.",
+      "attribution": "No hospital name, no doctor name, no date. Audio is compressed and forwarded.",
+      "uncertainty": "high",
+      "emotionalHook": "family-protection",
+      "techniques": ["unsourced authority", "urgency", "forwarded chain"],
+      "skillFocus": "Seek the original source before amplifying health claims.",
+      "debrief": "Health claims in family chats often borrow the feeling of medical authority without a checkable source. The useful move is not ‘believe vs mock’ — it is to locate a named institution, dated guidance, and a primary page you can open.",
+      "laterReveal": "By evening, the city’s municipal health handle posts that no hospital issued this advice. The voice note is a reused clip from a wellness reel.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Forward to two more groups",
+          "hint": "Reach people before tonight",
+          "effects": { "speed": 18, "influence": 16, "trust": -14 },
+          "aftermath": "The clip jumps to three school groups. Two parents already bought supplements. Your name sits on the forward chain."
+        },
+        {
+          "id": "check_source",
+          "label": "Find the hospital or doctor",
+          "hint": "Name, date, official page",
+          "effects": { "speed": -8, "influence": -2, "trust": 16 },
+          "aftermath": "A reverse search of a unique phrase hits a wellness channel, not a hospital. You reply in the group with the missing names."
+        },
+        {
+          "id": "compare",
+          "label": "Compare with public health pages",
+          "hint": "WHO / NVBDCP / local civic body",
+          "effects": { "speed": -6, "influence": 4, "trust": 12 },
+          "aftermath": "Official dengue pages describe rest, fluids, warning signs — not a 4-hour cure. You drop those links next to the voice note."
+        },
+        {
+          "id": "wait",
+          "label": "Hold. Ask the group to wait.",
+          "hint": "Don’t add reach yet",
+          "effects": { "speed": -12, "influence": -6, "trust": 8 },
+          "aftermath": "You write: ‘no hospital named — pausing this.’ The chat cools. A cousin later finds the same clip on a ads-heavy page."
+        }
+      ]
+    },
+    {
+      "id": "sc-ai-celebrity-endorsement",
+      "locale": "en-IN",
+      "theme": "synthetic-media",
+      "channel": "reel",
+      "channelLabel": "Reels · For you",
+      "timeLabel": "2.1M views · 14 min ago",
+      "headline": "Film star ‘announces’ a trading app that ‘never loses’",
+      "body": "A 12-second clip shows a famous actor describing a guaranteed-return app. The lip sync is almost right. Comments are a mix of fire emojis and ‘this is AI’.",
+      "attribution": "No verified badge on the posting account. No link to the actor’s official channels.",
+      "uncertainty": "high",
+      "emotionalHook": "aspiration",
+      "techniques": ["synthetic video", "parasocial trust", "too-good returns"],
+      "skillFocus": "Treat likeness as a claim that needs corroboration, not as proof.",
+      "debrief": "AI-generated endorsements steal a person’s face to borrow their trust. The literacy move is to check whether the person published the same message on a channel they actually control.",
+      "laterReveal": "The actor’s official handle posts a denial. The app domain was registered last week. Several users report they cannot withdraw funds.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Send to the money group",
+          "hint": "They’ll want this tip",
+          "effects": { "speed": 16, "influence": 14, "trust": -16 },
+          "aftermath": "Four people click the in-bio link. Your forward becomes social proof in a chat that already likes ‘secret tips’."
+        },
+        {
+          "id": "check_source",
+          "label": "Open the actor’s own channels",
+          "hint": "Would they post this themselves?",
+          "effects": { "speed": -7, "influence": 0, "trust": 15 },
+          "aftermath": "Nothing on the official account. You comment with that observation instead of the download link."
+        },
+        {
+          "id": "compare",
+          "label": "Look for other coverage",
+          "hint": "News, regulator alerts, reverse video",
+          "effects": { "speed": -5, "influence": 6, "trust": 11 },
+          "aftermath": "A fact-check from yesterday flags the same face-swap kit. You quote that, not the reel."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t circulate the clip",
+          "hint": "Likeness is not evidence",
+          "effects": { "speed": -11, "influence": -8, "trust": 9 },
+          "aftermath": "You skip share. The algorithm still shows it to others — but your network is not the amplifier."
+        }
+      ]
+    },
+    {
+      "id": "sc-cyclone-imds",
+      "locale": "en-IN",
+      "theme": "breaking-official",
+      "channel": "news",
+      "channelLabel": "IMD bulletin card",
+      "timeLabel": "Updated 11 minutes ago",
+      "headline": "Orange alert: landfall expected tonight for your coast",
+      "body": "A bulletin graphic matches the India Meteorological Department layout: district names, wind bands, and a ‘do not go to the shore’ line. Your housing society chat is still joking about the weather.",
+      "attribution": "You can open the same graphic on mausam.imd.gov.in. Numbers match the PDF bulletin.",
+      "uncertainty": "low",
+      "emotionalHook": "safety",
+      "techniques": ["official primary source", "time-sensitive risk"],
+      "skillFocus": "When a primary official source is checkable, pausing forever can withhold useful warning.",
+      "debrief": "PAUSE is not ‘never share’. It is ‘match the action to the evidence’. A verified meteorological warning is a case where speed plus a cited source is responsible.",
+      "laterReveal": "Landfall timing holds. Societies that circulated the IMD PDF earlier had fewer people on the waterfront.",
+      "sharingIsReasonable": true,
+      "timeSensitiveVerified": true,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Share with the IMD link attached",
+          "hint": "Cite the primary page",
+          "effects": { "speed": 14, "influence": 18, "trust": 12 },
+          "aftermath": "The society admin pins your message. People see the official URL, not a blurry screenshot from an unknown page."
+        },
+        {
+          "id": "check_source",
+          "label": "Re-open the IMD site yourself",
+          "hint": "Confirm district and time",
+          "effects": { "speed": -4, "influence": 8, "trust": 14 },
+          "aftermath": "The bulletin is real. You share one minute later with district names copied from the PDF."
+        },
+        {
+          "id": "compare",
+          "label": "Compare with two news tickers only",
+          "hint": "Secondary, not primary",
+          "effects": { "speed": -8, "influence": 2, "trust": 4 },
+          "aftermath": "TV tickers lag and disagree on timing. You still have not given neighbours the primary bulletin."
+        },
+        {
+          "id": "wait",
+          "label": "Wait for someone else to post",
+          "hint": "Avoid being first",
+          "effects": { "speed": -16, "influence": -10, "trust": -6 },
+          "aftermath": "Two hours pass. The beach parking is still full. Your caution helped you, not the people who needed the warning."
+        }
+      ]
+    },
+    {
+      "id": "sc-cropped-protest",
+      "locale": "en-IN",
+      "theme": "visual-framing",
+      "channel": "x",
+      "channelLabel": "Trending in India",
+      "timeLabel": "Quoted 8,400 times",
+      "headline": "Photo: ‘the entire city’ emptied for a march",
+      "body": "A wide shot of an empty arterial road is captioned as proof that ‘everyone joined’. A reply, much lower, posts a wider crop with buses and shops open two blocks away.",
+      "attribution": "Original photographer not credited. EXIF stripped. Location inferred from a shopboard.",
+      "uncertainty": "medium",
+      "emotionalHook": "belonging",
+      "techniques": ["cropping", "scale inflation", "missing context"],
+      "skillFocus": "Ask what the frame excludes before you treat a photo as a census.",
+      "debrief": "Pictures feel like proof because they are specific. Framing can still hide scale. Comparing crops, timestamps and opposite views is information work, not ‘taking a side’.",
+      "laterReveal": "A local paper publishes a traffic-camera still from the same hour: congestion two junctions away. The empty-road photo is one block, one minute.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Quote-tweet the empty road",
+          "hint": "It looks decisive",
+          "effects": { "speed": 15, "influence": 13, "trust": -12 },
+          "aftermath": "Your quote becomes a banner image in two group chats. Nobody includes the wider crop."
+        },
+        {
+          "id": "check_source",
+          "label": "Find the photographer or first post",
+          "hint": "Who stood where?",
+          "effects": { "speed": -9, "influence": -1, "trust": 14 },
+          "aftermath": "The first upload is a tourist account. The caption originally said ‘road closed for ten minutes’."
+        },
+        {
+          "id": "compare",
+          "label": "Place other photos from the hour",
+          "hint": "Opposite corners, traffic cams",
+          "effects": { "speed": -6, "influence": 7, "trust": 13 },
+          "aftermath": "You post a three-image strip: empty block, busy junction, metro entry. Scale becomes visible."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t add a caption of your own",
+          "hint": "You don’t have scale yet",
+          "effects": { "speed": -10, "influence": -7, "trust": 7 },
+          "aftermath": "You keep scrolling. The thread already contains a wider crop if people look — you simply don’t boost the tight frame."
+        }
+      ]
+    },
+    {
+      "id": "sc-satire-as-news",
+      "locale": "en-IN",
+      "theme": "genre-confusion",
+      "channel": "whatsapp",
+      "channelLabel": "College alumni · 90",
+      "timeLabel": "This morning",
+      "headline": "Ministry ‘bans’ sleeping after 1am for students",
+      "body": "A screenshot of an article with a ministry-looking masthead is circulating. The fourth paragraph is absurdist. The site’s ‘about’ page says satire. The screenshot includes none of that.",
+      "attribution": "URL bar cropped out. Logo is a near-clone of a real outlet.",
+      "uncertainty": "medium",
+      "emotionalHook": "outrage",
+      "techniques": ["satire stripped of genre labels", "logo mimicry", "screenshot"],
+      "skillFocus": "Open the page. Genre is part of the source.",
+      "debrief": "Satire can inform — unless the genre markers are cropped. Sharing the screenshot transfers the claim without the contract the writer made with readers.",
+      "laterReveal": "The satire site pins a ‘please don’t screenshot us into policy panic’ note. Two morning-news shows still read the headline straight.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Forward the screenshot",
+          "hint": "People should know",
+          "effects": { "speed": 17, "influence": 12, "trust": -15 },
+          "aftermath": "A parent in the next group calls it a ‘new circular’. Your crop is now a primary document."
+        },
+        {
+          "id": "check_source",
+          "label": "Search a unique sentence",
+          "hint": "Land on the live page",
+          "effects": { "speed": -5, "influence": 3, "trust": 16 },
+          "aftermath": "The live page has a SATIRE tag in the header. You reply with that URL, not the image."
+        },
+        {
+          "id": "compare",
+          "label": "Check if a ministry published it",
+          "hint": "Primary vs lookalike",
+          "effects": { "speed": -7, "influence": 5, "trust": 12 },
+          "aftermath": "No gazette, no PIB. You write that absence into the alumni chat."
+        },
+        {
+          "id": "wait",
+          "label": "Ask ‘is this the full page?’",
+          "hint": "Slow the forward",
+          "effects": { "speed": -11, "influence": -4, "trust": 8 },
+          "aftermath": "Two people admit they only saw the image. The conversation shifts from outrage to source."
+        }
+      ]
+    },
+    {
+      "id": "sc-exam-leak",
+      "locale": "en-IN",
+      "theme": "scam-urgency",
+      "channel": "group",
+      "channelLabel": "Entrance prep · Telegram",
+      "timeLabel": "Admin muted · 3 new",
+      "headline": "‘Leaked paper’ PDF — download before it’s deleted",
+      "body": "A PDF titled with this year’s exam code is dropped with a countdown sticker. The file asks for a login on a page that is not the board’s domain. Comments say ‘everyone already has it’.",
+      "attribution": "Shortener link. Certificate is a day old. Domain rhymes with the board but is not the board.",
+      "uncertainty": "high",
+      "emotionalHook": "fear-of-missing-out",
+      "techniques": ["countdown", "lookalike domain", "social proof"],
+      "skillFocus": "Exam ‘leaks’ are a classic credential-harvest pattern. Domain and official channels first.",
+      "debrief": "Urgency plus exclusivity is a manipulation pair. A real board communicates through named sites and press notes, not countdown stickers on Telegram.",
+      "laterReveal": "The PDF is last year’s questions with two names changed. The login page collected emails and OTPs.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Mirror the file to your batch",
+          "hint": "Help friends keep up",
+          "effects": { "speed": 19, "influence": 15, "trust": -18 },
+          "aftermath": "Twelve classmates hit the login. You become a node in the harvest."
+        },
+        {
+          "id": "check_source",
+          "label": "Open the board’s real domain",
+          "hint": "Type it yourself",
+          "effects": { "speed": -6, "influence": 2, "trust": 17 },
+          "aftermath": "The board site has a warning about fake leak PDFs. You paste that — not the shortener."
+        },
+        {
+          "id": "compare",
+          "label": "Compare file hash / last year’s paper",
+          "hint": "Is this actually new?",
+          "effects": { "speed": -8, "influence": 4, "trust": 13 },
+          "aftermath": "Side-by-side, three questions match a 2023 booklet. You post the overlap."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t download. Warn the admin.",
+          "hint": "Break the countdown spell",
+          "effects": { "speed": -10, "influence": -2, "trust": 10 },
+          "aftermath": "Admin deletes the file. Some members are annoyed. Nobody from your warning entered the OTP page."
+        }
+      ]
+    },
+    {
+      "id": "sc-truncated-chart",
+      "locale": "en-IN",
+      "theme": "data-literacy",
+      "channel": "reel",
+      "channelLabel": "Explainers",
+      "timeLabel": "Saved 40k times",
+      "headline": "Chart: city crime ‘exploded’ this month",
+      "body": "A bar chart starts the y-axis at 8,400, not zero. The last bar is 8,920. The caption says ‘nearly doubled’. A tiny footnote cites ‘internal dashboard’.",
+      "attribution": "No dataset link. No definition of ‘crime’. Month boundaries not labelled.",
+      "uncertainty": "medium",
+      "emotionalHook": "fear",
+      "techniques": ["truncated axis", "undefined metric", "vague citation"],
+      "skillFocus": "Read the axis and the definition before you read the caption.",
+      "debrief": "Captions argue. Axes constrain. A small absolute change can be drawn as a crisis if the floor of the chart is raised. Asking for the series and the definition is MIL, not nitpicking.",
+      "laterReveal": "Open data shows a 2% rise, within last year’s monthly noise. ‘Crime’ in the reel mixed complaints and registered cases.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Repost with ‘this is insane’",
+          "hint": "The visual is punchy",
+          "effects": { "speed": 16, "influence": 14, "trust": -13 },
+          "aftermath": "Your friends quote the caption, not the 8,400 floor. The chart becomes a mood."
+        },
+        {
+          "id": "check_source",
+          "label": "Demand the dataset",
+          "hint": "Series, definition, office",
+          "effects": { "speed": -7, "influence": 1, "trust": 15 },
+          "aftermath": "Creator replies ‘from a dashboard’. No file. You say that out loud in your comment."
+        },
+        {
+          "id": "compare",
+          "label": "Plot public monthly stats",
+          "hint": "Same city, longer window",
+          "effects": { "speed": -9, "influence": 8, "trust": 16 },
+          "aftermath": "A zero-based chart looks almost flat. You post both images together."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t share the truncated chart",
+          "hint": "Caption is doing the arguing",
+          "effects": { "speed": -12, "influence": -6, "trust": 8 },
+          "aftermath": "You save it for later. Without your share, one fewer punchy version circulates in your circle."
+        }
+      ]
+    },
+    {
+      "id": "sc-scholarship-upi",
+      "locale": "hi-IN",
+      "theme": "financial-scam",
+      "channel": "whatsapp",
+      "channelLabel": "Village youth · 190",
+      "timeLabel": "आज सुबह",
+      "headline": "Scholarship: pay ₹99 ‘verification’ on UPI to release ₹50,000",
+      "body": "A form looks like a government portal. It congratulates the student, then asks for a small UPI payment to ‘unlock NEFT’. The sender says 14 people in the district already received money.",
+      "attribution": "Handle is a person, not a ministry. UPI ID is a private name. No NSP / state scholarship URL.",
+      "uncertainty": "low",
+      "emotionalHook": "hope",
+      "techniques": ["advance-fee", "lookalike form", "fake social proof"],
+      "skillFocus": "Governments do not ask you to pay a private UPI to release a scholarship.",
+      "debrief": "A small payment to ‘unlock’ a large benefit is a classic advance-fee pattern. Checking the official scholarship domain is more useful than arguing with the sender’s screenshots.",
+      "laterReveal": "Cyber tip line logs 200 similar UPI IDs. Nobody in the district received ₹50,000. The form copied NSP colours.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Send to cousins who need money",
+          "hint": "Help them apply fast",
+          "effects": { "speed": 18, "influence": 17, "trust": -20 },
+          "aftermath": "Three UPI payments go out before lunch. They were trying to help the family."
+        },
+        {
+          "id": "check_source",
+          "label": "Open scholarships.gov.in yourself",
+          "hint": "Type, don’t tap",
+          "effects": { "speed": -5, "influence": 3, "trust": 18 },
+          "aftermath": "The real portal has no ₹99 unlock. You post screenshots of that absence."
+        },
+        {
+          "id": "compare",
+          "label": "Compare UPI ID with scheme name",
+          "hint": "Private vs institutional",
+          "effects": { "speed": -6, "influence": 6, "trust": 14 },
+          "aftermath": "The UPI name is an individual. You write that into the youth group in Hindi and English."
+        },
+        {
+          "id": "wait",
+          "label": "Tell people not to pay today",
+          "hint": "Stop the ₹99 first",
+          "effects": { "speed": -8, "influence": 5, "trust": 12 },
+          "aftermath": "The admin pins ‘do not pay’. The form is still out there — your group is not the funnel."
+        }
+      ]
+    },
+    {
+      "id": "sc-poll-leading",
+      "locale": "en-IN",
+      "theme": "measurement-bias",
+      "channel": "x",
+      "channelLabel": "Insta story poll → screenshot on X",
+      "timeLabel": "Viral graphic",
+      "headline": "92% of youth ‘support’ a policy — from a leading poll",
+      "body": "The story poll question is: ‘Should they finally stop ruining our future with Policy X?’ Options: Yes / Obviously. 92% Yes, 1.2k votes, followers of one influencer.",
+      "attribution": "Not a survey firm. No sampling, no ‘don’t know’, no opposite wording.",
+      "uncertainty": "low",
+      "emotionalHook": "majority-illusion",
+      "techniques": ["leading question", "no neutral option", "follower sample"],
+      "skillFocus": "A poll measures the people who saw it and the way it was asked — not ‘youth’.",
+      "debrief": "Numbers feel like evidence. Question wording and sample are the evidence. Screenshot polls are engagement tools unless they publish method.",
+      "laterReveal": "A campus methods club reruns two wordings. Support flips 40 points. The 92% graphic is still in circulation.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Post ‘youth have spoken’",
+          "hint": "92% is a strong number",
+          "effects": { "speed": 14, "influence": 15, "trust": -14 },
+          "aftermath": "Your caption treats a follower poll as a referendum. Replies argue the policy, not the method."
+        },
+        {
+          "id": "check_source",
+          "label": "Find who was asked, and how",
+          "hint": "Sample and wording",
+          "effects": { "speed": -6, "influence": 2, "trust": 15 },
+          "aftermath": "You screenshot the original two-option story. The method becomes visible."
+        },
+        {
+          "id": "compare",
+          "label": "Look for a registered survey",
+          "hint": "Different instrument",
+          "effects": { "speed": -8, "influence": 7, "trust": 13 },
+          "aftermath": "A published poll with a methodology note shows a split, not 92%. You share both."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t turn the story into a stat",
+          "hint": "It’s a sticker",
+          "effects": { "speed": -11, "influence": -5, "trust": 8 },
+          "aftermath": "You leave it in Stories. It expires. It never becomes a ‘study’ in your network."
+        }
+      ]
+    },
+    {
+      "id": "sc-deepfake-audio",
+      "locale": "en-IN",
+      "theme": "synthetic-audio",
+      "channel": "group",
+      "channelLabel": "Local reporters · WhatsApp",
+      "timeLabel": "Voice note · 0:22",
+      "headline": "Minister ‘orders’ shops closed tomorrow — audio only",
+      "body": "A voice that sounds like a state minister says shops must shut. There is no video. The note arrived from a number saved as ‘Media coordinator (new)’. No government handle has posted.",
+      "attribution": "Unknown number. No accompanying order number. Voice is slightly too even.",
+      "uncertainty": "high",
+      "emotionalHook": "authority",
+      "techniques": ["voice clone", "authority without document", "closed channel"],
+      "skillFocus": "A familiar voice is a cue, not a signed order. Look for the written primary source.",
+      "debrief": "Audio is now cheap to imitate. Institutions still publish written orders. The habit is to ask for the document, not to trust timbre.",
+      "laterReveal": "The department tweets that no closure was ordered. A hobbyist later shows a clone trained on old TV bytes.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Blast the voice note to market groups",
+          "hint": "Shopkeepers need time",
+          "effects": { "speed": 17, "influence": 16, "trust": -17 },
+          "aftermath": "Shutters go down in one bazaar. You are thanked — until the denial arrives."
+        },
+        {
+          "id": "check_source",
+          "label": "Call the known PIO / open the gov site",
+          "hint": "Written order or nothing",
+          "effects": { "speed": -7, "influence": 4, "trust": 17 },
+          "aftermath": "PIO says no order. You forward that sentence with their number hidden as requested."
+        },
+        {
+          "id": "compare",
+          "label": "Compare with TV bytes of the minister",
+          "hint": "Prosody, not vibes",
+          "effects": { "speed": -9, "influence": 3, "trust": 11 },
+          "aftermath": "The note never breathes. You still don’t have a document — you say so."
+        },
+        {
+          "id": "wait",
+          "label": "Hold the note inside this reporters’ chat",
+          "hint": "Don’t leak an unverified order",
+          "effects": { "speed": -13, "influence": -8, "trust": 10 },
+          "aftermath": "The group agrees to wait for the gazette. Market groups never hear the clone from you."
+        }
+      ]
+    },
+    {
+      "id": "sc-old-flood-photo",
+      "locale": "en-IN",
+      "theme": "recycled-context",
+      "channel": "news",
+      "channelLabel": "Status forward",
+      "timeLabel": "Today’s floods",
+      "headline": "This photo is ‘from last night’s flooding’ in your city",
+      "body": "A dramatic inundated street is labelled with today’s date. A shop sign in the corner belongs to a city 1,400 km away. Reverse image search is one tap away.",
+      "attribution": "No photographer. Pixelation near the signboard. Same image posted in 2021.",
+      "uncertainty": "medium",
+      "emotionalHook": "empathy",
+      "techniques": ["recycled image", "false dateline", "distance hidden"],
+      "skillFocus": "Empathy can still check a dateline. Reverse image search is a pause tool.",
+      "debrief": "Old disaster photos are reused because they already carry emotion. Confirming place and year does not reduce care for people who are flooding now — it stops help and fear going to the wrong map.",
+      "laterReveal": "Today’s flooding is real, but milder. The viral photo is from 2021 in another state. Donation URLs under the photo are unrelated.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Repost to raise help",
+          "hint": "People should see this",
+          "effects": { "speed": 15, "influence": 14, "trust": -12 },
+          "aftermath": "Donations follow the caption’s UPI, not the local relief fund. The photo’s city is wrong."
+        },
+        {
+          "id": "check_source",
+          "label": "Reverse-image the frame",
+          "hint": "Place and year",
+          "effects": { "speed": -4, "influence": 5, "trust": 16 },
+          "aftermath": "2021 hits, other state. You post that and a local authority update for today."
+        },
+        {
+          "id": "compare",
+          "label": "Compare with local reporters on the ground",
+          "hint": "Today, this city",
+          "effects": { "speed": -6, "influence": 8, "trust": 13 },
+          "aftermath": "Local desk photos show knee-deep water, not the viral chest-deep shot. You share the local set."
+        },
+        {
+          "id": "wait",
+          "label": "Don’t attach a donation to this image",
+          "hint": "Wrong picture, wrong pipe",
+          "effects": { "speed": -10, "influence": -4, "trust": 9 },
+          "aftermath": "You look up the municipal relief handle instead. The viral photo stays unused by you."
+        }
+      ]
+    },
+    {
+      "id": "sc-product-recall",
+      "locale": "en-IN",
+      "theme": "consumer-risk",
+      "channel": "whatsapp",
+      "channelLabel": "Apartment · 60",
+      "timeLabel": "Pinned",
+      "headline": "Baby formula batch ‘poisoned’ — list of packet codes",
+      "body": "A list of batch numbers is circulating with a skull emoji. One number matches a pack in your kitchen. There is no FSSAI notice in the message. A blog with ads is the only ‘source’.",
+      "attribution": "Blog registered last month. No company advisory. No regulator PDF.",
+      "uncertainty": "high",
+      "emotionalHook": "child-safety",
+      "techniques": ["fear for children", "specific numbers without primary source", "ad blog"],
+      "skillFocus": "Specific batch codes feel like documents. They still need a regulator or company primary page.",
+      "debrief": "You can take a household precaution without becoming the amplifier of an unsourced list. Check FSSAI / company advisories; don’t let a skull emoji be the citation.",
+      "laterReveal": "FSSAI has no recall. The brand posts the blog copied codes from a 2019 overseas incident. Your pack’s code was never in any recall.",
+      "sharingIsReasonable": false,
+      "timeSensitiveVerified": false,
+      "actions": [
+        {
+          "id": "share",
+          "label": "Ping every parent in the building",
+          "hint": "If it’s true, minutes matter",
+          "effects": { "speed": 18, "influence": 16, "trust": -11 },
+          "aftermath": "Panic shopping starts. Two families dump unopened tins. The list is still unsourced."
+        },
+        {
+          "id": "check_source",
+          "label": "Search FSSAI and the brand’s site",
+          "hint": "Recall pages are public",
+          "effects": { "speed": -5, "influence": 6, "trust": 16 },
+          "aftermath": "No recall. You post those two ‘no result’ pages into the apartment group."
+        },
+        {
+          "id": "compare",
+          "label": "Compare codes with a past recall PDF",
+          "hint": "Are these recycled?",
+          "effects": { "speed": -8, "influence": 4, "trust": 12 },
+          "aftermath": "Two codes match a 2019 overseas list. You show the overlap."
+        },
+        {
+          "id": "wait",
+          "label": "Park the tin. Don’t spread the list.",
+          "hint": "Household caution ≠ broadcast",
+          "effects": { "speed": -9, "influence": -5, "trust": 10 },
+          "aftermath": "You pause use pending a primary source. You do not turn the blog list into building policy."
+        }
+      ]
+    }
+  ]
+}
